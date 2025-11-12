@@ -1,0 +1,416 @@
+.fira-sans-regular {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+/*shared sryles for all code*/
+
+
+* {
+    margin: 0px;
+}
+
+
+
+
+
+
+
+
+/*nav bar styles start here*/
+.hero {
+    width: 1024px;
+    margin: 26px 128px 0px 128px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-title {
+    color: rgba(14, 14, 14, 1);
+    font-family: "Fira Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 30px;
+
+}
+
+.btn-primary {
+    padding: 12px 22px;
+    color: rgba(0, 106, 80, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 17px;
+    letter-spacing: 0%;
+    background: none;
+    border: 1px solid rgba(0, 106, 80, 1);
+    border-radius: 8px;
+}
+
+/*nav bar styles end here*/
+
+/* header banner styles start here */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    width: 1024px;
+    height: 448px;
+    margin: 20px 128px 64px 128px;
+    border-radius: 24px;
+    background: rgba(198, 228, 214, 1);
+
+}
+
+.banner-title {
+    padding: 92px 0px 146px 46px;
+}
+
+.banner-title p {
+    color: rgba(14, 14, 14, 0.5);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 23px;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+
+}
+
+.banner-title h2 {
+    color: rgba(14, 14, 14, 1);
+    width: 460px;
+    font-family: "Fira Sans", sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 54px;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.banner-title button {
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 17px;
+
+    border-radius: 8px;
+    background: rgba(0, 106, 80, 1);
+    padding: 17px 28px 17px 28px;
+    border: none;
+    color: white;
+}
+
+.banner-img {
+    width: 380px;
+    height: 320px;
+    padding: 64px 48px 64px 0px;
+}
+
+/* header banner styles end here */
+
+
+
+/*main section styles start here */
+/* pillar section styles start here */
+
+.pillar-section {
+    width: 1024px;
+    height: auto;
+    margin: 64px 128px 0px 128px;
+}
+
+.pillar-section-title {
+
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+}
+
+.pillar-container {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.pillar-item {
+    width: 240px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    border-radius: 16px;
+    background: #FFFFFF;
+}
+
+.pillar-item img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.pillar-item h4 {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 8px;
+}
+
+.pillar-item p {
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+/*pillar section styles end here */
+
+/*vision section styles start here */
+
+.vision-section {
+    width: 1024px;
+    height: auto;
+    margin: 64px 128px 0px 128px;
+}
+
+.vision-section-title {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.vision-section-description {
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 26px;
+}
+
+.vision-container {
+    display: flex;
+    gap: 20px;
+}
+
+.vision-item {
+    width: 328px;
+    box-sizing: border-box;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(247, 235, 207, 1);
+}
+
+.item1 {
+    background: rgba(84, 144, 245, 0.2);
+}
+
+.item2 {
+    background: rgba(198, 228, 214, 1);
+}
+
+.item3 {
+    background: rgba(247, 235, 207, 1);
+}
+
+.vision-item img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.vision-item h4 {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 8px;
+}
+
+.vision-item p {
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+
+.vision-item .btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    margin-top: 40px;
+
+
+    color: rgba(255, 255, 255, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 15px;
+    letter-spacing: 0%;
+}
+
+.blue {
+    background-color: #5490F5;
+}
+
+.green {
+    background-color: #09A15C;
+}
+
+.yellow {
+    background-color: #FFC239;
+}
+
+/* vision future */
+
+.vision-future {
+    box-sizing: border-box;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    border-radius: 16px;
+    padding: 38px 20px;
+    background: rgba(255, 255, 255, 1);
+    margin-top: 26px;
+    background-image: url(../assets/quote-bg.png);
+    background-repeat: no-repeat;
+    background-position: left 20px top 20px;
+    background-size: 50px 50px;
+}
+
+.vision-future .quote {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+
+}
+
+.vision-future .author {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 4px;
+}
+
+.vision-future .author-title {
+    color: rgba(14, 14, 14, 0.6);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+/* vision section styles end here */
+/*table section styles start here */
+
+.table-section {
+    width: 1024px;
+    height: auto;
+    margin: 64px 128px 128px 128px;
+}
+
+.table-caption {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    padding: 26px;
+    border-radius: 16px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background: #FFFFFF;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 16px;
+    background-color: white;
+}
+
+th {
+    text-align: justify;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    padding: 20px;
+    background: rgba(198, 228, 214, 1);
+   
+
+    font-family: "Fira Sans",sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+td {
+    width: auto;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 15px;
+    letter-spacing: 0%;
+
+}
+
+
+
+td select {
+    border-radius: 4px;
+    background: rgba(198, 228, 214, 1);
+    padding: 6px;
+    margin-left:25px ;
+}
