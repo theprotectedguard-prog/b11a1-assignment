@@ -348,7 +348,7 @@
 .table-section {
     width: 1024px;
     height: auto;
-    margin: 64px 128px 128px 128px;
+    margin: 64px 128px 0px 128px;
 }
 
 .table-caption {
@@ -381,9 +381,9 @@ th {
     border: 1px solid rgba(14, 14, 14, 0.15);
     padding: 20px;
     background: rgba(198, 228, 214, 1);
-   
 
-    font-family: "Fira Sans",sans-serif;
+
+    font-family: "Fira Sans", sans-serif;
     font-size: 18px;
     font-weight: 600;
     line-height: 20px;
@@ -403,14 +403,305 @@ td {
     font-weight: 600;
     line-height: 15px;
     letter-spacing: 0%;
-
 }
-
-
 
 td select {
     border-radius: 4px;
     background: rgba(198, 228, 214, 1);
     padding: 6px;
-    margin-left:25px ;
+    margin-left: 25px;
 }
+
+/*table section styles end here */
+
+/*news section start here*/
+
+.news-section {
+    width: 1024px;
+    height: auto;
+    margin: 64px 128px 0px 128px;
+}
+
+.news-section-title {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.news-section-description {
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+
+}
+
+.news-box {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 26px;
+    margin-top: 24px;
+    padding: 38px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    border-radius: 24px;
+
+}
+
+.news-details h3 {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+.news-details img {
+    width: 106px;
+    height: 32px;
+    margin: 6px 0px;
+}
+
+
+.news-details p {
+
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0%;
+
+}
+
+.pub-date {
+    margin-bottom: 8px;
+}
+
+.btn-read-more {
+    border-radius: 8px;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 24px;
+    background: rgba(0, 106, 80, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 16;
+    color: rgba(255, 255, 255, 1);
+}
+
+
+
+.thumbnail-box img {
+    width: 326px;
+    height: 244px;
+    border-radius: 20px;
+}
+
+/*news section end here*/
+
+/*donate section start here*/
+.donate-section {
+    width: 1024px;
+    height: auto;
+    margin: 64px 128px 0px 128px;
+}
+
+.donate-section-title {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.donate-section-description {
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.amount-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.amount-box {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 18px;
+    margin: 24px 82px 26px;
+}
+
+.amount-btn {
+    color: rgba(14, 14, 14, 0.8);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+
+    border: none;
+    border-radius: 16px;
+    padding: 32px;
+
+}
+.green-amount{
+     background: rgba(198, 228, 214, 1);
+}
+
+.custom-amount {
+
+    width: 450px;
+    padding: 16px 32px;
+
+
+    border-radius: 16px;
+    color: rgba(14, 14, 14, 0.3);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+
+
+}
+
+/*donate section end here*/
+
+/*subscribe section start here*/
+
+.subscribe-section {
+    width: 1024px;
+    height: 316px;
+    margin: 64px 128px 0px 128px;
+    border-radius: 24px;
+    background: rgba(198, 228, 214, 1);
+}
+
+.subscribe-section h3 {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira sans", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+    padding-top: 64px;
+    padding-bottom: 19px;
+}
+
+.subscribe-section p {
+
+    color: rgba(14, 14, 14, 0.7);
+
+    font-family: "Fira sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.input-btn {
+    display: flex;
+    justify-content: center;
+    margin: 16px 0px;
+
+}
+
+.btn-email {
+    width: 450px;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px 0px 0px 8px;
+
+    color: rgba(14, 14, 14, 0.3);
+
+    font-family: "Fira Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0%;
+}
+
+.btn-subscribe {
+    width: 120px;
+    padding: 14px 26px;
+    border: none;
+    border-radius: 0px 8px 8px 0px;
+    background: rgba(0, 106, 80, 1);
+
+
+
+    color: rgba(255, 255, 255, 1);
+
+    font-family: "Fira Sans:", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+/*subscribe section end here*/
+/*main section styles end here */
+
+
+/*footer section start here*/
+
+.footer-section {
+    width: 1024px;
+    margin: 64px 128px 0px 128px;
+}
+
+.footer-title {
+    color: rgba(14, 14, 14, 1);
+
+    font-family: "Fira sans", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.social-icon img {
+    width: 24px;
+    height: 24px;
+    margin: 26px 0px 40px;
+}
+
+/*footer section end here*/
